@@ -1,0 +1,60 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#121212;
+  color:white;
+  font-family:Arial, sans-serif;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px;
+  background:#1c1c1c;
+  border-bottom:2px solid #4ECDC4;
+}
+
+nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+a{
+  color:#4ECDC4;
+  text-decoration:none;
+}
+
+a:hover{
+  opacity:.8;
+}
+
+h2{
+  margin:20px;
+}
+
+button{
+  background:#4ECDC4;
+  border:none;
+  padding:10px;
+  border-radius:8px;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+button:hover{
+  opacity:.8;
+}
+
+.product-card{
+  background:#1f1f1f;
+  padding:20px;
+  margin:20px;
+  border-radius:12px;
+  border:1px solid #333;
+}
